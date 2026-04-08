@@ -1,0 +1,62 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--deep-brown);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.quoteBox {
+  background: var(--deep-brown);
+  border-radius: var(--radius);
+  padding: 1.2rem 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.quoteText {
+  color: var(--light-gold);
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.8rem;
+  justify-content: center;
+}
+
+.filterBtn {
+  padding: 0.45rem 1.2rem;
+  border-radius: 20px;
+  border: 2px solid var(--terracotta);
+  background: transparent;
+  color: var(--terracotta);
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.filterBtn:hover {
+  background: var(--terracotta);
+  color: var(--white);
+}
+
+.activeFilter {
+  background: var(--terracotta);
+  color: var(--white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+}

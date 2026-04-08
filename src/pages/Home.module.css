@@ -1,0 +1,122 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--deep-brown), var(--warm-brown));
+  border-radius: 20px;
+  margin-bottom: 3rem;
+  color: var(--cream);
+}
+
+.heroTitle {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--cream);
+}
+
+.heroTitle em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.heroSub {
+  font-size: 1.1rem;
+  color: var(--light-gold);
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  color: var(--light-gold);
+}
+
+.btnPrimary {
+  background: var(--terracotta);
+  color: var(--white);
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.btnPrimary:hover {
+  background: var(--warm-brown);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: var(--light-gold);
+  border: 1px solid var(--light-gold);
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.btnSecondary:hover {
+  background: rgba(245, 230, 195, 0.15);
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.sectionHeader h2 {
+  font-size: 1.8rem;
+  color: var(--deep-brown);
+}
+
+.toggleBtn {
+  background: var(--light-gold);
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  color: var(--warm-brown);
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.toggleBtn:hover {
+  background: var(--gold);
+  color: var(--white);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+
+.tipsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: var(--deep-brown);
+  margin-bottom: 1.2rem;
+}

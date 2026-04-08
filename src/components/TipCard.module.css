@@ -1,0 +1,26 @@
+.tip {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: var(--light-gold);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.5rem;
+}
+
+.icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--deep-brown);
+  margin-bottom: 0.3rem;
+}
+
+.text {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  line-height: 1.5;
+}

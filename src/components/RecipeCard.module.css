@@ -1,0 +1,52 @@
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-left: 4px solid var(--terracotta);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(61, 32, 8, 0.18);
+}
+
+.emoji {
+  font-size: 2.8rem;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: 1.2rem;
+  color: var(--deep-brown);
+  margin-bottom: 0.3rem;
+}
+
+.category {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--terracotta);
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.time {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  line-height: 1.5;
+}
